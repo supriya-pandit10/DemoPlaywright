@@ -22,6 +22,4 @@ test("Calender Validations", async ({page})=>
         expect(value).toEqual(expectedList[i]);
 
     }
-
-
 });
