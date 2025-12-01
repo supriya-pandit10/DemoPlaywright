@@ -24,3 +24,10 @@ test("Popup Validations", async ({page})=>
 
 
 });
+
+test("Screenshot and Visual Comparision", async({page}) =>
+{
+     
+    await page.goto("https://rahulshettyacademy.com/AutomationPractice/");
+    await expect()
+});

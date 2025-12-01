@@ -14,8 +14,6 @@ test.beforeAll( async ()=>
     const apiUtils = new APiUtils(apiContext, loginPayLoad);
     response = await apiUtils.createOrder(orderPayload);
 
-        
-
 });
 
 

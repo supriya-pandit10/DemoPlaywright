@@ -7,6 +7,7 @@ test('First Playwright test', async ({browser})=>
 //step1-open browser
     const context = await browser.newContext();
     const page = await context.newPage();
+    
     await page.goto("https://rahulshettyacademy.com/client/#/dashboard/dash");
     console.log(await page.title());
     //step2-enter u/p
@@ -38,7 +39,7 @@ test('Page Playwright test', async ({page})=>
 
 test('Rahul Shetty Test Page', async({page})=>
 {
-  
+    
     await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
     await page.locator("#userEmail").fill("supriya.pandit019@gmail.com");
     await page.locator("#userPassword").fill("Pramod@01");
@@ -77,11 +78,15 @@ test("Register Activity", async({page})=>
     
 });
 
-test("Child Window Handling", async({browser})=>
+test.only("Child Window Handling", async({browser})=>
 {
     const context = await browser.newContext();
     const page = await context.newPage();
+    //page.route('**/*.{jpg,png, jpeg}', route=> route.abort());
     const userName = page.locator("#username");
+    const signIn = page.locator("#signInBtn");
+    page.on('request', request=> console.log(request.url()));
+    page.on('response', Response => console.log(Response.url(), Response.status()));
     await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
     const documentLink = page.locator("[href*='documents-request']");
     
