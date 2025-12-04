@@ -2,6 +2,10 @@
 import { defineConfig, devices } from '@playwright/test';
 import { trace } from 'console';
 
+
+export default defineConfig({
+  reporter: "allure-playwright",
+});
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv

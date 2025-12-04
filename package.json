@@ -2,13 +2,24 @@
   "name": "playwrightautomation",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "regression": "npx playwright test",
+    "webTests": "npx playwright test --grep @Web",
+    "APITests" : "npx playwright test --grep @API",
+    "SafariNewConfig" : "npx playwright test --config playwright.config1.js --project=chrome"
+
+
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@playwright/test": "^1.56.1",
-    "@types/node": "^24.10.1"
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1",
+    "allure-playwright": "^3.4.3"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
   }
 }

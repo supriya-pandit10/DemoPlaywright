@@ -1,5 +1,5 @@
 const {test, expect, request} = require('@playwright/test');
-const {APiUtils} = require('./utils/APiUtils');
+const {APiUtils} = require('../utils/APiUtils');
 
 const loginPayLoad = {userEmail:"supriya.pandit019@gmail.com",userPassword:"Pramod@01"};
 const orderPayload = {orders:[{country: "Cuba", productOrderedId: "68a961459320a140fe1ca57a"}]};

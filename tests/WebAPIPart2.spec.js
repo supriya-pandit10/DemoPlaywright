@@ -97,7 +97,7 @@ test("Client Login Page", async () =>
 
 });
 
-test("test Case 2", async ()=> 
+test("@API test Case 2", async ()=> 
 {
     const productName = "ZARA COAT 3";
     const page = await webContext.newPage();

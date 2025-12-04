@@ -1,6 +1,6 @@
 const {expect, test} = require('@playwright/test');
 
-test("Playwright Special Locators", async ({page})=>
+test("@Web Playwright Special Locators", async ({page})=>
 {
     await page.goto("https://rahulshettyacademy.com/angularpractice/");
     await page.getByLabel("Check me out if you Love IceCreams!").click();
